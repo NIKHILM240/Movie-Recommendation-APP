@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Recommendation App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Movie App</h1>
+    <input type="text" id="search" placeholder="Search movies...">
+  </header>
+
+  <main>
+    <div class="controls">
+      <label for="sortFavorites">Sort Favorites:</label>
+      <select id="sortFavorites">
+        <option value="recent">Most Recent</option>
+        <option value="alpha">Alphabetical</option>
+        <option value="rating">Rating</option>
+      </select>
+    </div>
+
+    <h2>Trending Movies</h2>
+    <div id="movies" class="movies-grid"></div>
+
+    <h2>Favorites</h2>
+    <div id="favorites" class="movies-grid"></div>
+
+    <h2>Watchlist</h2>
+    <div id="watchlist" class="movies-grid"></div>
+  </main>
+
+  <!-- Movie Modal -->
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <img id="modalImg" src="" alt="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalOverview"></p>
+      <p><strong>Release Date:</strong> <span id="modalDate"></span></p>
+      <p><strong>Rating:</strong> <span id="modalRating"></span></p>
+      <p><strong>Genres:</strong> <span id="modalGenres"></span></p>
+      <div class="modal-buttons">
+        <button id="watchNowBtn">Watch Now</button>
+        <button id="addWatchlistBtn">Add to Watchlist</button>
+      </div>
+
+      <!-- Trailer -->
+      <div id="trailerContainer" class="trailer">
+        <iframe id="trailerFrame" width="100%" height="315" src="" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
